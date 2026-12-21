@@ -37,7 +37,7 @@ LAMPORTS_PER_SOL = makefun_bot.LAMPORTS_PER_SOL
 
 # --- parameter (V0 = parameter juara edisi 17 Des, + take-profit baru) ---
 DUMP_WIN = 10          # slot — jendela ukur dip
-DUMP_PCT = 12          # persen — beli bila harga turun >= 12% dalam jendela
+DUMP_PCT = 15          # persen — V2: dip lebih dalam
 RET_WIN = 5            # slot — jendela pembeli kembali
 BUYERS_MIN = 5         # pembeli berbeda minimum dalam jendela kembali
 AGE_MIN = 20           # slot — umur minimum koin sejak CreateEvent
@@ -46,8 +46,8 @@ SIZE = 80_000_000      # 0,08 SOL per beli
 MIN_SIZE = 10_000_000  # 0,01 SOL — ambang hitung round trip
 SLIP_BPS = 1500
 STOP_PCT = 97          # jual bila proceeds <= 97% biaya
-TRAIL_PCT = 94         # jual bila proceeds <= 94% puncak proceeds
-TP_PCT = 100000       # praktis nonaktif di V1 (uji: TP 125% V0 memotong rider)
+TRAIL_PCT = 96         # V2: trail lebih ketat
+TP_PCT = 115           # V2: TP 115%
 HOLD = 120             # slot — tahan maksimum posisi biasa
 RIDER_RQ = 25 * LAMPORTS_PER_SOL
 RIDER_TRAIL_PCT = 75
