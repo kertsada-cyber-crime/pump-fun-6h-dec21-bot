@@ -47,7 +47,7 @@ MIN_SIZE = 10_000_000  # 0,01 SOL — ambang hitung round trip
 SLIP_BPS = 1500
 STOP_PCT = 97          # jual bila proceeds <= 97% biaya
 TRAIL_PCT = 94         # jual bila proceeds <= 94% puncak proceeds
-TP_PCT = 125           # jual bila proceeds >= 125% biaya
+TP_PCT = 100000       # praktis nonaktif di V1 (uji: TP 125% V0 memotong rider)
 HOLD = 120             # slot — tahan maksimum posisi biasa
 RIDER_RQ = 25 * LAMPORTS_PER_SOL
 RIDER_TRAIL_PCT = 75
